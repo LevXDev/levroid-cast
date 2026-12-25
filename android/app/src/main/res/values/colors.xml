@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="levroid_bg">#0A0F14</color>
+    <color name="levroid_card">#111922</color>
+    <color name="levroid_sub_card">#15202B</color>
+    <color name="levroid_border">#1F3140</color>
+    <color name="levroid_emerald">#10B981</color>
+    <color name="levroid_emerald_soft">#0B2A20</color>
+    <color name="levroid_emerald_text">#6EE7B7</color>
+    <color name="levroid_ink">#F2F7F5</color>
+    <color name="levroid_muted">#94A8B8</color>
+    <color name="levroid_red">#EF4444</color>
+</resources>

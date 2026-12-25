@@ -1,0 +1,9 @@
+Levroid Cast
+Copyright (C) 2026 Levser / Levroid Cast Contributors
+Licensed under the Apache License, Version 2.0.
+
+Open-Source Components & Attributions:
+- USB & Wireless ADB Mirroring Engine: scrcpy (https://github.com/Genymobile/scrcpy), Apache-2.0,
+  including official Android Platform Tools (adb), Apache-2.0.
+- QR Code Generation (Windows): qrcode-rust, MIT/Apache-2.0.
+- QR Code Scanner (Android): zxing-android-embedded, Apache-2.0.

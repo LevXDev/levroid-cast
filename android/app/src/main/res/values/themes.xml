@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LevroidCast" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/levroid_emerald</item>
+        <item name="colorOnPrimary">#041A12</item>
+        <item name="android:windowBackground">@color/levroid_bg</item>
+        <item name="android:statusBarColor">@color/levroid_bg</item>
+        <item name="android:navigationBarColor">@color/levroid_bg</item>
+    </style>
+</resources>
