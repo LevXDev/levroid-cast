@@ -16,25 +16,25 @@
 <br>
 
 <p align="center">
-  <a href="https://github.com/thelevi34/levroid-cast/releases/download/v1.0.0/LevroidCast-Android.apk">
+  <a href="https://github.com/LevXDev/levroid-cast/releases/download/v1.0.0/LevroidCast-Android.apk">
     <img src="docs/badges/btn-android.svg" height="62" alt="Download for Android (LevroidCast-Android.apk)">
   </a>
   &nbsp;
-  <a href="https://github.com/thelevi34/levroid-cast/releases/download/v1.0.0/LevroidCast.exe">
+  <a href="https://github.com/LevXDev/levroid-cast/releases/download/v1.0.0/LevroidCast.exe">
     <img src="docs/badges/btn-windows.svg" height="62" alt="Download for Windows (LevroidCast.exe)">
   </a>
   &nbsp;
-  <a href="https://github.com/thelevi34/levroid-cast/releases/download/v1.0.0/LevroidCastSetup.exe">
+  <a href="https://github.com/LevXDev/levroid-cast/releases/download/v1.0.0/LevroidCastSetup.exe">
     <img src="docs/badges/btn-windows-setup.svg" height="62" alt="Download Windows Installer (LevroidCastSetup.exe)">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/thelevi34/levroid-cast/releases/latest">All Releases (v1.0.0)</a> ·
+  <a href="https://github.com/LevXDev/levroid-cast/releases/latest">All Releases (v1.0.0)</a> ·
   <a href="#two-ways-to-connect-android">Wi-Fi vs USB</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#build-from-source">Build from Source</a> ·
-  <a href="https://github.com/thelevi34/levser-cast">Looking for iPhone / AirPlay? Try LevserCast →</a>
+  <a href="https://github.com/LevXDev/levser-cast">Looking for iPhone / AirPlay? Try LevserCast →</a>
 </p>
 
 ---
@@ -43,7 +43,7 @@
 
 | Mode | Requirements on Android | Quality &amp; Audio | Control from PC |
 | :--- | :--- | :---: | :---: |
-| **1. Wi-Fi Cast (App / QR Code)** | Install [**`LevroidCast-Android.apk`**](https://github.com/thelevi34/levroid-cast/releases/download/v1.0.0/LevroidCast-Android.apk) (no USB cable, no Developer Options!) | **1080p · 60 FPS** (H.264 GPU + Phone Audio) | View + Fullscreen |
+| **1. Wi-Fi Cast (App / QR Code)** | Install [**`LevroidCast-Android.apk`**](https://github.com/LevXDev/levroid-cast/releases/download/v1.0.0/LevroidCast-Android.apk) (no USB cable, no Developer Options!) | **1080p · 60 FPS** (H.264 GPU + Phone Audio) | View + Fullscreen |
 | **2. USB &amp; Wireless ADB (Zero-App)** | **No app install needed** (just enable USB Debugging once) | **1080p / Native · 60–120 FPS** + Audio | **Full Mouse &amp; Keyboard** + 1-click **USB → Wi-Fi** |
 
 ---
@@ -65,8 +65,8 @@
 ## Quick Start
 
 ### Option A: Wi-Fi Cast (No Cable, No Developer Options)
-1. Download and run [**`LevroidCast.exe`**](https://github.com/thelevi34/levroid-cast/releases/download/v1.0.0/LevroidCast.exe) *(or install via [**`LevroidCastSetup.exe`**](https://github.com/thelevi34/levroid-cast/releases/download/v1.0.0/LevroidCastSetup.exe))* on Windows 10/11.
-2. Download and install [**`LevroidCast-Android.apk`**](https://github.com/thelevi34/levroid-cast/releases/download/v1.0.0/LevroidCast-Android.apk) on your Android 10–15 phone.
+1. Download and run [**`LevroidCast.exe`**](https://github.com/LevXDev/levroid-cast/releases/download/v1.0.0/LevroidCast.exe) *(or install via [**`LevroidCastSetup.exe`**](https://github.com/LevXDev/levroid-cast/releases/download/v1.0.0/LevroidCastSetup.exe))* on Windows 10/11.
+2. Download and install [**`LevroidCast-Android.apk`**](https://github.com/LevXDev/levroid-cast/releases/download/v1.0.0/LevroidCast-Android.apk) on your Android 10–15 phone.
 3. Make sure your phone and PC are on the **same Wi-Fi**.
 4. Open **Levroid Cast** on Android → tap your PC name (auto-discovered!) or tap **Scan QR Code** → **Start Casting (1080p · 60 FPS)**!
 
